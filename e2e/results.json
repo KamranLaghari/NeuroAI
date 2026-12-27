@@ -1,0 +1,224 @@
+{
+  "base": "http://localhost:3000",
+  "passed": 41,
+  "failed": 2,
+  "steps": [
+    {
+      "step": "Landing headline exact copy",
+      "ok": true,
+      "detail": "Understand How You Learn. Improve How You Remember."
+    },
+    {
+      "step": "Landing feature card: Memory Training",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Landing feature card: Attention Training",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Landing feature card: AI Learning Assistant",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Landing feature card: Spaced Repetition",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Landing feature card: Cognitive Analytics",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Landing feature card: Profile & Settings",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Landing has How It Works section",
+      "ok": true,
+      "detail": "section + 4-step loop present"
+    },
+    {
+      "step": "Landing has science + AI explanation",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Landing has educational disclaimer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Landing explains privacy / no account",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Landing has footer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Animated brain SVG present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Dashboard loads for Maya (demo profile)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Dashboard labels demo data",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Dashboard has time-aware welcome message",
+      "ok": true,
+      "detail": "NeuroLearn AI"
+    },
+    {
+      "step": "Dashboard shows daily activity chart",
+      "ok": true,
+      "detail": "Daily activity"
+    },
+    {
+      "step": "Dashboard shows today's goal",
+      "ok": true,
+      "detail": "Today's goal"
+    },
+    {
+      "step": "Dashboard shows memory + attention scores",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Dashboard shows progress / streak",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Dashboard shows recommended activities",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Dashboard shows recent assessments",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Dashboard has charts",
+      "ok": true,
+      "detail": "2 chart surfaces"
+    },
+    {
+      "step": "Nav item works: Dashboard -> /dashboard",
+      "ok": true,
+      "detail": "http://localhost:3000/dashboard"
+    },
+    {
+      "step": "Nav item works: Memory Training -> /memory",
+      "ok": true,
+      "detail": "http://localhost:3000/memory"
+    },
+    {
+      "step": "Nav item works: Attention Training -> /attention",
+      "ok": true,
+      "detail": "http://localhost:3000/attention"
+    },
+    {
+      "step": "Nav item works: AI Learning Assistant -> /assistant",
+      "ok": true,
+      "detail": "http://localhost:3000/assistant"
+    },
+    {
+      "step": "Nav item works: Spaced Repetition -> /revision",
+      "ok": true,
+      "detail": "http://localhost:3000/revision"
+    },
+    {
+      "step": "Nav item works: Cognitive Analytics -> /analytics",
+      "ok": true,
+      "detail": "http://localhost:3000/analytics"
+    },
+    {
+      "step": "Nav item works: Profile & Settings -> /profile",
+      "ok": true,
+      "detail": "http://localhost:3000/profile"
+    },
+    {
+      "step": "Number Memory: 4 rounds saved, server-scored result shown",
+      "ok": true,
+      "detail": "9.1"
+    },
+    {
+      "step": "Word Memory: 2 rounds studied, recalled and saved",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "step": "Pattern Memory: 3 patterns reproduced and saved",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "step": "Memory history table lists saved runs",
+      "ok": true,
+      "detail": "4 Pattern Memory rows"
+    },
+    {
+      "step": "Memory history header reflects saved Pattern Memory sessions",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Memory page has history chart",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Attention page shows not-validated-clinical disclaimer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "step": "Reaction Time: trials completed and saved",
+      "ok": true,
+      "detail": "58.4"
+    },
+    {
+      "step": "Focus Challenge: Go/No-Go run completed and saved",
+      "ok": true,
+      "detail": "94.1"
+    },
+    {
+      "step": "Visual Search: 10 trials completed and saved",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "step": "Attention history table lists saved runs",
+      "ok": true,
+      "detail": "3 Visual Search rows"
+    },
+    {
+      "step": "Attention history header reflects saved Visual Search sessions",
+      "ok": false,
+      "detail": ""
+    },
+    {
+      "step": "Attention Training",
+      "ok": false,
+      "detail": "AssertionError: Attention history header reflects saved Visual Search sessions: condition failed"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": []
+}

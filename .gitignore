@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+backend/data/*.db
+backend/data/*.db-wal
+backend/data/*.db-shm
+
+# Node / Next.js
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/.next/
+*.tsbuildinfo
+next-env.d.ts
+
+# Environment
+.env
+backend/.env
+frontend/.env.local
+frontend/.env
+
+# Test artifacts / tooling
+e2e/artifacts/
+.playwright/
+test-results/
